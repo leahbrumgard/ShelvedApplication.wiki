@@ -1,5 +1,5 @@
-*Feature list
-*UI Sketches
-*Domain Analysis
-*Use Cases
-*Architecture Proposal
+* [[Feature list|Feature list]]
+* [[UI Sketches|UI Sketches]]
+* [[Domain Analysis|Domain Analysis]]
+* [[Use Cases|Use Cases]]
+* [[Architecture Proposal|Architecture Proposal]]
