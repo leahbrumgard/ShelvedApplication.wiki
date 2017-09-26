@@ -45,5 +45,6 @@
   * Change color/pattern of your virtual shelf (white, wood, black)
   * hidden ratings for sellers/lenders & purchasers/borrowers, which, when they have greater than X negative ratings, their corresponding capabilities are taken away
   * Handle transactions (selling/buying books)
+  * Sharing book wishlists 
 
 
