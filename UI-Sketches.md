@@ -1,1 +1,1 @@
-temp
+[[images/connectHome.jpg]]
