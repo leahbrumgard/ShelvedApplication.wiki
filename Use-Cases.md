@@ -5,7 +5,7 @@
 
 1. User selects camera tab
 2. User chooses whether to take a photo or import photo from library
-3. If user has chosen to take a photo, next chooses whether to scan a ISBN barcode, or take a picture of a bookshelf, or a book cover
+3. If user has chosen to take a photo, user chooses whether to scan an ISBN barcode, take a picture of a bookshelf, or take a picture of a book cover
 4. Shelved asks user to validate or edit each book's title
 5. Shelved asks user to choose/create destination shelf (see Use Cases - Create Bookshelf)
 6. Shelved allocates the books to the correct bookshelf. Shelved indicates success and asks user whether they want to view the bookshelf
@@ -34,9 +34,9 @@
 * Postcondition: User1 successfully contact User2
 
 1. User1 browses to see available books nearby/within connections
-2. User1 clicks on a book, see User2 as the owner of the book. 
-3. If User2 is not yet a connection, User1 needs to add User2 as a contact. User2 must accept User1 to continue
-4. User1 may now message User2 indicating their interest in the book, User2 may reply
+2. User1 clicks on a book and sees that User2 is the owner of the book
+3. If User2 is not yet a connection, User1 must add User2 as a contact to continue. User2 must also accept User1 to continue
+4. User1 may now message User2 indicating their interest in the book, and User2 may reply
 
 **Search for books**
 * Primary actors: User, Shelved
