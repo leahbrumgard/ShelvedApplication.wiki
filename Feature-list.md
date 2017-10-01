@@ -3,7 +3,7 @@
     * Log in with Facebook / Gmail / Goodreads / Create account+password / Generate anonymous ID (can still create acc+pass later) 
     * Import friends from Facebook / Gmail (email extension) / Goodreads
 
-  * Profile required unless you’re anon browsing
+  * Profile required
     * Full Name, username, photo (shelfie), bio?
     * Private or full profile (to connections/non-connections)
     * Add/remove connections
@@ -20,7 +20,6 @@
     * Manually scan ISBNs then drag books to position 
     * Manually type in name of book
     * Public/private distinctions
-
 
   * View bookshelf
     * Search for books - show book view
