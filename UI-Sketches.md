@@ -1,1 +1,1 @@
-[[images/connectHome.jpg]]
+![](images/connectHome.jpg)
