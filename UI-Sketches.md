@@ -1,1 +1,5 @@
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/connectHome.jpg)
+![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/connectOne.jpg)
+![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/connectBasket.jpg)
+![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/connectTwo.jpg)
+![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/connectMessaging.jpg)
