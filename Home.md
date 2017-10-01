@@ -5,3 +5,4 @@ Shelved is an android app that helps you manage your personal library. Shelve yo
 This app may also be used with CDs and DVDs for shelving, wish lists, local lending, and selling.
 ## Documentation
 See [[requirements|Requirements]] of Shelved.
+See [[um_class| Class Diagram]] of Shelved.
