@@ -1,1 +1,1 @@
-![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/FullSizeRender.jpg)
+![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/IMG_1920.JPG)
