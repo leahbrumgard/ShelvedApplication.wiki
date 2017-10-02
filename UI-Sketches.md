@@ -26,3 +26,6 @@ This is the book view that prompts messaging:
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/connectTwo.jpg)  
 This is the messaging view:  
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/connectMessaging.jpg)  
+## Profile  
+The profile tab shows both a user's shelves and a user's lists:
+![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Profile.jpg)
