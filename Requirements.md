@@ -3,3 +3,4 @@
 * [[Domain Analysis|Domain Analysis]]
 * [[Use Cases|Use Cases]]
 * [[Architecture Proposal|Architecture Proposal]]
+* [[Similar Applications|Similar Applications]]
