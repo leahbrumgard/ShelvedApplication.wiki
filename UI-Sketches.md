@@ -1,11 +1,11 @@
 ## My Shelves
-This is the default screen for the app, and the first screen the user will see after clicking the shelf tab:
+This is the default screen for the app, and the first screen the user will see after clicking the shelf tab:  
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/FullSizeRender.jpg)
-The user may zoom in to a particular bookshelf:
+The user may zoom in to a particular bookshelf:  
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/FullSizeRender%20(3).jpg)
-The user may also zoom in to a particular shelf within the bookshelf:
+The user may also zoom in to a particular shelf within the bookshelf:  
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/FullSizeRender%20(4).jpg)
-The user may choose to view all their books in "list-view":
+The user may choose to view all their books in "list-view":  
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/FullSizeRender%20(5).jpg)
 ## Search
 This is the main screen for the search tab:
