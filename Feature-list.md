@@ -38,6 +38,7 @@
     * Borrowing & buying books
       * Connection view: items listed ‘for sale’ or ‘for borrowing’ by connections. Location view: items listed ‘for sale’ or ‘for borrowing’ by users near you. All of this is filterable by wishlist items.
     * Messaging within connections/ otherwise use message requests
+    * Shopping list to store saved books available for borrowing or purchase.
 
 * **Extended features**
   * Allow user to change the color of the book’s spine on their shelf
