@@ -4,3 +4,4 @@
 * [[Use Cases|Use Cases]]
 * [[Deployment Diagram|Deployment Diagram]]
 * [[Similar Applications|Similar Applications]]
+* [[Architecture|Architecture]]
