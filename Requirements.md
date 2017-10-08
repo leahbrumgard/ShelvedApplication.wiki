@@ -2,5 +2,5 @@
 * [[UI Sketches|UI Sketches]]
 * [[Domain Analysis|Domain Analysis]]
 * [[Use Cases|Use Cases]]
-* [[Architecture Proposal|Architecture Proposal]]
+* [[Deployment Diagram|Deployment Diagram]]
 * [[Similar Applications|Similar Applications]]
