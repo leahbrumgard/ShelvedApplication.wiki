@@ -4,4 +4,4 @@ Shelved is an MVC Android application using Android Studio for the graphical use
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Architecture_phone.jpg)
 
 ## Server Architecture:
-![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Architecture_server.jpg)
+![]((https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Architecture_server.jpg))
