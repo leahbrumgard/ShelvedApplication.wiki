@@ -11,7 +11,7 @@ The user may choose to view all their books in "list-view":
 This is the main screen for the search tab:  
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/SearchResult.jpg)  
 This is the result screen for the individual book:  
-![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/SearchScreen.jpg)  
+![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Picture1.jpg)  
 ## Camera
 This is the main screen for the camera tab. The user elects to take a photo of their whole shelf.  
 ![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Camera.jpg)  
