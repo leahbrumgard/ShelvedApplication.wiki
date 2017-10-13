@@ -10,3 +10,5 @@
 #### Connect tab shows for sale/lend/near you
 ![Connect tab shows for sale/lend/near you interface diagram](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/ForSale.jpg)
 
+#### Profile tab has options for messaging and viewing shelves/lists
+![Profile tab has options for messaging and viewing shelves/lists interface diagram](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Profile%20.jpg)
