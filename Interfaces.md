@@ -3,3 +3,7 @@
 
 #### Search book and add to your shelf/list
 ![Search book and add to your shelf/list interface diagram](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Search_and_add.jpg)
+
+#### Use camera to scan/take photo of book
+![Camera book save interface diagram](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Camera_book_save.jpg)
+
