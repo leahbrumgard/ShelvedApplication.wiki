@@ -1,1 +1,1 @@
-* OCR App Prototype:
+* [OCR Application](https://github.swarthmore.edu/CS71-F17/group-shelved/tree/master/prototype/OCRApplication) is an Android app that uses the OCR engine Tesseract to extract text from images on your phone. The project uses a fork of Tesseract called tess-two. The main activity takes in a picture of a file of printed/scanned text, and then uses the tess-two library and english as the training source data to return the text content of that photo. 
