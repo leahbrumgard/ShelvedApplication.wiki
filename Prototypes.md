@@ -1,1 +1,4 @@
 * [OCR Application](https://github.swarthmore.edu/CS71-F17/group-shelved/tree/master/prototype/OCRApplication) is an Android app that uses the OCR engine Tesseract to extract text from images on your phone. The project uses a fork of Tesseract called tess-two. The main activity takes in a picture of a file of printed/scanned text, and then uses the tess-two library and english as the training source data to return the text content of that photo. 
+
+
+* [Scanner Application](https://github.swarthmore.edu/CS71-F17/group-shelved/tree/master/ScannerPrototype2) is an android application that uses the ZBar barcode scanning library to extract information from a photo of a barcode. Upon startup, the activity currently opens the camera on the Android phone and waits for a photo to be taken, and then attempts to gather information.
