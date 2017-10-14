@@ -2,3 +2,5 @@
 
 
 * [Scanner Application](https://github.swarthmore.edu/CS71-F17/group-shelved/tree/master/ScannerPrototype2) is an android application that uses the ZBar barcode scanning library to extract information from a photo of a barcode. Upon startup, the activity currently opens the camera on the Android phone and waits for a photo to be taken, and then attempts to gather information.
+
+* [Facebook Login Application](https://github.swarthmore.edu/CS71-F17/group-shelved/tree/master/prototypes/ShelvedLogin5) is an android app which uses the Facebook SDK to let a user login to Facebook. Upon startup, the user is presented with an empty screen showing a "Login to Facebook" button which, once clicked, lets a user (must be a developer account right now) log on.
