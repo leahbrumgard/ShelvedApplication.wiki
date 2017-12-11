@@ -1,1 +1,1 @@
-![](https://github.swarthmore.edu/CS71-F17/group-shelved/blob/master/images/Architechture%20Diagram%20-%20p1.jpg)
+![](https://github.com/leahbrumgard/ShelvedApplication/blob/master/images/Architechture%20Diagram%20-%20p1.jpg)
